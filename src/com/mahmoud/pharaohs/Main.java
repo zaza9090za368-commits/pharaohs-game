@@ -134,7 +134,7 @@ public class Main extends Activity {
                 canvas = holder.lockCanvas();
                 if (canvas == null) return;
                 canvas.drawColor(Color.parseColor("#0B1A2A"));
-                paint.setColor(Color.GOLD);
+                paint.setColor(Color.parseColor("#FFD700"));
                 canvas.drawCircle(playerX, playerY, 42f, paint);
                 paint.setColor(Color.RED);
                 for (Obstacle obs : obstacles) {
